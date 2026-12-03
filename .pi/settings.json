@@ -13,6 +13,7 @@
     "npm:@mrclrchtr/supi-consulting",
     "npm:@mrclrchtr/supi-debug",
     "npm:@mrclrchtr/supi-prompt-improver",
-    "npm:@mrclrchtr/supi-skills"
+    "npm:@mrclrchtr/supi-skills",
+    "npm:@mrclrchtr/supi-pi-patches"
   ]
 }
