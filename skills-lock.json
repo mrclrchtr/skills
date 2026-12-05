@@ -1,8 +1,31 @@
 {
   "skills": {
+    "claude-md-improver": {
+      "commit": "108c5d7661e990f01ebbb591e56e4d55240e4c8d",
+      "computedHash": "2041a7f2ddf4083ddaf09023e7b1d54d944863ce2b5595d8473227afc33d0c9b",
+      "skillPath": "skills/claude-md-improver/SKILL.md",
+      "source": "mrclrchtr/supi",
+      "sourceType": "github"
+    },
+    "claude-md-revision": {
+      "commit": "108c5d7661e990f01ebbb591e56e4d55240e4c8d",
+      "computedHash": "20851e5297463cbdc54fddbdd1fdd1979e995b52444c9cc64c91adee06b42375",
+      "skillPath": "skills/claude-md-revision/SKILL.md",
+      "source": "mrclrchtr/supi",
+      "sourceType": "github"
+    },
     "commit": {
-      "computedHash": "",
-      "source": "mrclrchtr/skills",
+      "commit": "108c5d7661e990f01ebbb591e56e4d55240e4c8d",
+      "computedHash": "e547dba2f4f4781b015398ecc557d82e3fcab98058c2750c658447286e74de4b",
+      "skillPath": "skills/commit/SKILL.md",
+      "source": "mrclrchtr/supi",
+      "sourceType": "github"
+    },
+    "grilling": {
+      "commit": "108c5d7661e990f01ebbb591e56e4d55240e4c8d",
+      "computedHash": "bdc95a59cc26cd3922501337c30ce2ee2741bc86dca51983f515dbf00a911d6b",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "source": "mrclrchtr/supi",
       "sourceType": "github"
     }
   },
